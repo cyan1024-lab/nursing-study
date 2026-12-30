@@ -49,6 +49,8 @@ a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outli
 .cohort{font-weight:800;font-size:clamp(19px,3.1vw,29px);line-height:1.35;letter-spacing:-.045em;color:var(--teal);margin:0 0 12px}@media(max-width:620px){.cohort{font-size:clamp(19px,5.4vw,25px);margin-bottom:10px}}
 .checklist-panel .section-head{align-items:center}.check-count{color:var(--teal);font-weight:750;white-space:nowrap;font-size:14px}.check-progress progress{width:100%;height:9px;accent-color:#16565e;border:0;border-radius:8px}.check-columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.check-group{border:1px solid var(--line);border-radius:16px;padding:15px}.check-group h3{font-size:15px;color:var(--teal);margin:0 0 8px}.exam-check{display:flex;align-items:flex-start;gap:11px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}.exam-check input{appearance:auto;accent-color:#16565e;width:21px;height:21px;flex:none;margin:2px 0 0;cursor:pointer}.exam-check input:checked+span strong{text-decoration:line-through;color:var(--muted)}.exam-check span{min-width:0}.exam-check strong{font-size:15px;display:block}.exam-check small{display:block;color:var(--muted);font-size:13px;line-height:1.5;margin-top:3px}.exam-alert{padding:15px 17px;border-radius:14px;background:var(--rose);color:var(--roseink)}.exam-alert strong{font-size:16px}.exam-alert p{color:inherit;margin:5px 0!important;font-size:14px}.exam-alert a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:650}.check-footer{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}#check-reset{border:1px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-size:14px;padding:9px 12px;border-radius:10px;cursor:pointer;white-space:nowrap}
 @media(max-width:620px){.check-columns{grid-template-columns:1fr;gap:12px}.checklist-panel .section-head{align-items:flex-start}.check-footer{align-items:flex-start}}
+ 
+.login-banner{align-items:flex-start}.login-banner>div:last-child{flex:1;min-width:0}.access-guide{margin-top:15px;padding:15px 17px;background:#ffffff13;border:1px solid #ffffff40;border-radius:13px}.access-guide h3{font-size:16px;font-weight:800;margin:0 0 6px}.access-example{background:#ffffff;color:#16565e;padding:10px 12px;border-radius:9px;margin:11px 0;line-height:1.55}.access-example span{display:block;font-size:12px;font-weight:650;margin-bottom:3px}.access-example strong{display:block;font-size:14px}.access-guide .access-note{font-size:13px}@media(max-width:620px){.access-guide{padding:12px}}
 </style>
 </head>
 <body>
@@ -58,14 +60,14 @@ a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outli
 <div><p class="eyebrow">2027 제67회 간호사 국가시험</p><p class="cohort">경운대학교 간호학과 4학년</p><h1 id="heading">국가고시<span>학습자료실</span></h1><p class="sub">끝까지 최선을 다하는 여러분을 응원합니다.</p></div><div class="count" aria-label="국가시험 남은 날짜"><div class="count-label">국가고시까지</div><div class="dday" id="dday">D-day</div><div class="exam">2027. 01. 22. (금)</div></div>
 
 </section>
-<section class="login-banner" aria-labelledby="login-title"><div class="login-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg></div><div><h2 id="login-title">학습자료는 경운대학교 구글 계정으로 로그인 후 이용하세요.</h2><p>LMS 오류로 국가고시 대비 자료를 이곳에서 제공합니다. 개인 구글 계정으로는 학습자료 접근이 제한될 수 있습니다. 모의고사는 별도의 응시 계정을 사용합니다.</p></div></section>
+<section class="login-banner" aria-labelledby="login-title"><div class="login-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg></div><div><h2 id="login-title">학습자료는 경운대학교 구글 계정으로 로그인 후 이용하세요.</h2><p>모의고사는 별도의 응시 계정을 사용합니다.</p><div class="access-guide"><h3>학교 구글 계정이 없는 학생 안내</h3><p>개인 구글 계정으로 접속한 후, 액세스 권한 요청 시 메시지란에 반드시 <strong>분반과 성명</strong>을 기재해 주세요.</p><div class="access-example"><span>권한 요청 메시지 예시</span><strong>4학년 A반 홍길동입니다. 자료 열람 권한을 요청합니다.</strong></div><p class="access-note">재학생 여부 확인 후 열람 권한을 부여합니다. 분반 및 성명이 확인되지 않는 경우 승인이 제한될 수 있습니다.</p></div></div></section>
 <div class="resource-grid">
 <section class="panel resource-panel" aria-labelledby="library">
 <div class="iconbox" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h7l2 2h9v11H3zM3 7V4h7l2 3"/></svg></div>
 <h2 id="library">국가고시 대비자료</h2><p>담당 교수님이 업로드한 학습자료를 확인하고 내려받을 수 있습니다.</p>
 <a class="button resource-button" href="https://drive.google.com/drive/folders/1oO1Ju6r5OR17rXD02tDhIWeYsGKv53at?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> 학습자료 열기 및 다운로드</a>
 <div class="copyright" role="note"><strong>저작권 및 배포 금지</strong><p>자료는 저작권의 보호를 받습니다. 개인 학습 목적으로만 이용하며 무단 복제, 재배포, 외부 공유 및 게시를 금합니다.</p></div>
-<details><summary>자료가 열리지 않을 때</summary><p>경운대학교 구글 계정으로 로그인했는지 확인하세요. 접근 권한이 없으면 담당 교수님께 문의하세요.</p></details>
+<details><summary>자료가 열리지 않을 때</summary><p>경운대학교 구글 계정으로 로그인했는지 확인하세요. 학교 계정이 없는 학생은 개인 구글 계정으로 액세스 권한을 요청하고 메시지란에 분반과 성명을 기재해 주세요.</p></details>
 <details><summary>교수자 자료 업로드 안내</summary><p>편집 권한을 부여받은 교수님은 학습자료실을 열어 직접 파일을 업로드할 수 있습니다.</p></details>
 </section>
 <section class="panel resource-panel mock-panel" aria-labelledby="mock-title">
@@ -77,6 +79,7 @@ a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outli
 <p class="mock-note">응시기간을 확인하고 기간 내에 응시해 주세요.</p>
 </section>
 </div>
+
 <section class="panel" aria-labelledby="subjects"><div class="section-head"><div><h2 id="subjects">국가시험 과목 구성</h2><p class="small">총 8과목 · 295문항</p></div></div>
 <div class="sessions"><section class="session"><header>1교시 · 105문항</header><div class="subject"><span>성인간호학</span><span>70문항</span></div><div class="subject"><span>모성간호학</span><span>35문항</span></div></section><section class="session"><header>2교시 · 105문항</header><div class="subject"><span>아동간호학</span><span>35문항</span></div><div class="subject"><span>지역사회간호학</span><span>35문항</span></div><div class="subject"><span>정신간호학</span><span>35문항</span></div></section><section class="session"><header>3교시 · 85문항</header><div class="subject"><span>간호관리학</span><span>35문항</span></div><div class="subject"><span>기본간호학</span><span>30문항</span></div><div class="subject"><span>보건의약관계법규</span><span>20문항</span></div></section></div>
 <a class="official" href="https://www.kuksiwon.or.kr/subcnt/c_2005/1/view.do?seq=7&amp;itm_seq=05" target="_blank" rel="noopener noreferrer">국시원 간호사 시험정보 확인</a></section>
